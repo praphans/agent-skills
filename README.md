@@ -152,6 +152,7 @@ agent-skills/
 │       └── SECURITY-REPORT.template.md
 ├── efficient-agent-workflow/
 │   ├── SKILL.md
+│   ├── README.md
 │   └── references/
 └── workflow-continuity/
     ├── SKILL.md

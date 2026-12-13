@@ -19,7 +19,7 @@ Never test a third-party or production target merely because a URL or credential
 Record repository/application, revision/environment, in-scope components/interfaces/roles, exclusions, authorization limits, data sensitivity, business impact, and available architecture/security documentation. If ambiguity could cause unauthorized or disruptive testing, pause and ask one focused question.
 
 ### 2. Threat model
-Identify assets, security objectives, trust boundaries, entry points, actors/privileges, data flows, sensitive state transitions, external dependencies, and abuse cases. Use [references/threat-modeling-and-coverage.md](references/threat-modeling-and-coverage.md) and the report template when useful.
+Identify assets, security objectives, trust boundaries, entry points, actors/privileges, data flows, sensitive state transitions, external dependencies, and abuse cases. Use [references/threat-modeling-and-coverage.md](references/threat-modeling-and-coverage.md), [templates/THREAT-MODEL.template.md](templates/THREAT-MODEL.template.md), and [templates/SECURITY-REPORT.template.md](templates/SECURITY-REPORT.template.md) when useful.
 
 ### 3. Select coverage by risk
 Consider authentication/session, authorization/tenant isolation, input/output handling, injection/deserialization, cryptography/secrets, configuration, file handling, API abuse/business logic, logging/alerting, dependencies, CI/CD, artifacts, backup/restore, and data lifecycle. Do not apply every check blindly.

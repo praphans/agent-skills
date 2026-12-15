@@ -24,6 +24,7 @@ A central library of independent AI agent skills. Each skill focuses on a specif
 | Skill | Purpose | Documentation |
 |---|---|---|
 | **solution-planning** | Turn business needs into requirements, solution options, architecture decisions, and delivery plans. | [Overview](./solution-planning/README.md) · [SKILL.md](./solution-planning/SKILL.md) |
+| **right-sized-engineering** | Choose the smallest complete engineering solution; control scope and complexity without weakening quality or safety. | [Overview](./right-sized-engineering/README.md) · [SKILL.md](./right-sized-engineering/SKILL.md) |
 | **ui-ux-standardization** | Standardize design tokens, reusable components, page patterns, accessibility, and responsive behavior. | [Overview](./ui-ux-standardization/README.md) · [SKILL.md](./ui-ux-standardization/SKILL.md) |
 | **code-review** | Review changes for evidence-backed defects, regressions, and maintainability risks. | [Overview](./code-review/README.md) · [SKILL.md](./code-review/SKILL.md) |
 | **test-engineering** | Design, implement, and improve risk-based, deterministic software tests. | [Overview](./test-engineering/README.md) · [SKILL.md](./test-engineering/SKILL.md) |
@@ -54,6 +55,7 @@ Run these commands from the target project root. Install only the skills relevan
 
 ```bash
 gh skill install praphans/agent-skills solution-planning
+gh skill install praphans/agent-skills right-sized-engineering
 gh skill install praphans/agent-skills ui-ux-standardization
 gh skill install praphans/agent-skills code-review
 gh skill install praphans/agent-skills test-engineering
@@ -68,6 +70,7 @@ For agents configured to discover skills in `.agents/skills`:
 
 ```bash
 gh skill install praphans/agent-skills solution-planning --dir ".agents/skills"
+gh skill install praphans/agent-skills right-sized-engineering --dir ".agents/skills"
 gh skill install praphans/agent-skills ui-ux-standardization --dir ".agents/skills"
 gh skill install praphans/agent-skills code-review --dir ".agents/skills"
 gh skill install praphans/agent-skills test-engineering --dir ".agents/skills"
@@ -95,6 +98,7 @@ See the [GitHub CLI install guide](https://cli.github.com/manual/gh_skill_instal
 ## Suggested engineering workflow
 
 1. **solution-planning** — clarify the problem, requirements, architecture, and delivery approach.
+2. **right-sized-engineering** — choose a justified implementation scope and complexity while preserving quality boundaries.
 2. **ui-ux-standardization** — standardize interface patterns when the work involves a user-facing application.
 3. **efficient-agent-workflow** — minimize unnecessary context and tool use during execution.
 4. **workflow-continuity** — checkpoint and hand off multi-step work.
@@ -118,6 +122,14 @@ agent-skills/
 │   └── templates/
 │       ├── SOLUTION-BRIEF.template.md
 │       └── ADR.template.md
+├── right-sized-engineering/
+│   ├── SKILL.md
+│   ├── README.md
+│   ├── references/
+│   │   ├── decision-framework.md
+│   │   └── quality-boundaries.md
+│   └── templates/
+│       └── CHANGE-SCOPE.template.md
 ├── ui-ux-standardization/
 │   ├── SKILL.md
 │   ├── README.md
